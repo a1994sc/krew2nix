@@ -1,0 +1,52 @@
+{
+  "plugin": "topo",
+  "version": "v0.3.1",
+  "homepage": "https://github.com/bmscomp/topo",
+  "description": "Shows the topology of a cluster and of the applications deployed on it:\ncomponents, images, interactions, roles and the inferred architecture\npattern, for one app or all of them. Compares two clusters (kube contexts\nor saved snapshots) and lists every difference; exits 1 when their apps differ.\nRead-only: it only lists resources and never reads Secrets.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_arm64.tar.gz",
+      "sha256": "7f5641660e96626ac206c05b9d819fb34ac35af6535205c3eb0e38ab2a576207",
+      "bin": "kubectl-topo",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_arm64.tar.gz",
+      "sha256": "91dab05d378077faee4c297b4082c4abfb3cee535fa4fa3d03f79cc5c0657f20",
+      "bin": "kubectl-topo",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_amd64.tar.gz",
+      "sha256": "64fd92f77ef84cf9cef106843bec6ba1db7bc63817d48fa52c2d11bd97c6ab7a",
+      "bin": "kubectl-topo",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_amd64.tar.gz",
+      "sha256": "0a9bd7b8e8a8a0abb4235debf7c7a3ff6f150563342c1de596a85c0bc3a56fa6",
+      "bin": "kubectl-topo",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

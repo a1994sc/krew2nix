@@ -1,0 +1,52 @@
+{
+  "plugin": "pvbench",
+  "version": "v0.1.2",
+  "homepage": "https://github.com/sdmoradi/pvbench",
+  "description": "Inspect PersistentVolumeClaims and benchmark Kubernetes storage\nperformance using controlled FIO workloads.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_darwin_arm64.tar.gz",
+      "sha256": "27fa79b2abb9e79c6e06cfdddab9974ed1ba3fab8a207d144040e568a3700624",
+      "bin": "kubectl-pvbench",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_linux_arm64.tar.gz",
+      "sha256": "495874ca5e2dfd0102bda07f1af9b9a9b85fd10551bdf9ecb2f3f335ef145e91",
+      "bin": "kubectl-pvbench",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_darwin_amd64.tar.gz",
+      "sha256": "314cf2c11e6168c99b0befa09957ab811a7340f5b3b0526e758c39088f2dd957",
+      "bin": "kubectl-pvbench",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_linux_amd64.tar.gz",
+      "sha256": "db36093ae692dd8228818982e6f3e8fab6c6cf27de8a303775a45ccc934a9eb9",
+      "bin": "kubectl-pvbench",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}
