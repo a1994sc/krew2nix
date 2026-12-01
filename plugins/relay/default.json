@@ -1,12 +1,12 @@
 {
   "plugin": "relay",
-  "version": "v0.2.1",
+  "version": "v0.2.2",
   "homepage": "https://github.com/knight42/krelay",
   "description": "This kubectl plugin is a drop-in replacement for `kubectl port-forward` with some enhanced features:\n* Supports UDP port forwarding\n* Supports simultaneous forwarding of data to multiple targets\n* Forwarding session will not be interfered after performing rolling updates\n* Forwarding data to the given IP or hostname that is accessible within the kubernetes cluster\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_darwin-arm64.tar.gz",
-      "sha256": "e4d3f743b8df981af7855a46fd74ef7ae4e9c0a80b39413dbddc23db5fdbdf43",
+      "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_darwin-arm64.tar.gz",
+      "sha256": "cbf2e0a814e279ce6a427d110c583228a1ed1f19e0941e35eca8c2baf393df08",
       "bin": "kubectl-relay",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_linux-arm64.tar.gz",
-      "sha256": "3a18fc33380d0768656f9efefafcf8e0295a1f9774c3cdd35cd04c059f8b8623",
+      "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_linux-arm64.tar.gz",
+      "sha256": "a81ac0262716d4f0e5fa9e9dc3e1188da61fa0d545a25a66054e31feb3c0d785",
       "bin": "kubectl-relay",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_darwin-amd64.tar.gz",
-      "sha256": "7fec0b3e4c9c7c2a201137fd6776c7d77fc4733e0632f40365c54e7c8684d6ea",
+      "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_darwin-amd64.tar.gz",
+      "sha256": "d66a26f4f51eb9523c4bb9c12a9102d1ac106b30816daa060b8e3eaa9b85779b",
       "bin": "kubectl-relay",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_linux-amd64.tar.gz",
-      "sha256": "a626c87363484d77ea35d5ef9c0e7d2f064392f4346402f5707c68a6cc370224",
+      "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_linux-amd64.tar.gz",
+      "sha256": "f475fd71d8903eec272f00b0c1ae1c1abc6583104ddfaa9c5d66fe249e2dc11c",
       "bin": "kubectl-relay",
       "files": [
         {
