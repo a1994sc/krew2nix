@@ -1,12 +1,12 @@
 {
   "plugin": "support-bundle",
-  "version": "v0.134.4",
+  "version": "v0.134.5",
   "homepage": "https://github.com/replicatedhq/troubleshoot",
-  "description": "This plugin collects information about the cluster, and automatically\nredacts sensitive data from being collected. This can optionally include\napplication-specific data.  The plugin writes the collected files into a\nsingle archive named support-bundle.tar.gz. This archive can be manually\ninspected or uploaded to https://vendor.replicated.com for automated\nanalysis.\n\nApplication developers can create and host a Collector manifest that\ndefines information to be collected.\n\nFor information on creating a Collector manifest, view the documentation\nat https://help.replicated.com/docs/troubleshoot/kubernetes/collectors/defining-collectors/\n\nUsage:\n  $ kubectl support-bundle <uri>\n\n  where <uri> references a set of application collectors\n\n  For example:\n\n  $ kubectl support-bundle https://troubleshoot.replicated.com\n\nFor additional options:\n  $ kubectl support-bundle --help\n\nDocumentation:\n  Full documentation on this plugin is available at:\n  https://help.replicated.com/docs/troubleshoot/kubernetes/support-bundle/overview/\n\n  For application developers writing collectors and analyzers:\n  https://help.replicated.com/docs/troubleshoot/kubernetes/collectors/defining-collectors/\n",
+  "description": "This plugin collects information about the cluster, and automatically\nredacts sensitive data from being collected. This can optionally include\napplication-specific data.  The plugin writes the collected files into a\nsingle archive named support-bundle.tar.gz. This archive can be manually\ninspected or uploaded to https://vendor.replicated.com for automated\nanalysis.\n\nApplication developers can create and host a Collector manifest that\ndefines information to be collected.\n\nFor information on creating a Collector manifest, view the documentation\nat https://troubleshoot.sh/docs/collect/\n\nUsage:\n  $ kubectl support-bundle <uri>\n\n  where <uri> references a set of application collectors\n\n  For example:\n\n  $ kubectl support-bundle https://troubleshoot.replicated.com\n\nFor additional options:\n  $ kubectl support-bundle --help\n\nDocumentation:\n  Full documentation on this plugin is available at:\n  https://troubleshoot.sh/docs/support-bundle/introduction/\n\n  For application developers writing collectors and analyzers:\n  https://troubleshoot.sh/docs/collect/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_darwin_all.tar.gz",
-      "sha256": "45347ca8378c469200a49b1271a182b5a86ffe0660cc2fbf40a16a0d3c0ef917",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz",
+      "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
       "bin": "support-bundle",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_linux_arm64.tar.gz",
-      "sha256": "50ec9a581ca71374d59801ba08657d063ab98a5d3c73f510a06dd5c7ece5a221",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_arm64.tar.gz",
+      "sha256": "3897ed4ee4daf32c52e7081856b28c06c3a34403d77cb5f321f45bf3e990799f",
       "bin": "support-bundle",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_darwin_all.tar.gz",
-      "sha256": "45347ca8378c469200a49b1271a182b5a86ffe0660cc2fbf40a16a0d3c0ef917",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz",
+      "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
       "bin": "support-bundle",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_linux_amd64.tar.gz",
-      "sha256": "120ffd7d641f608202a134d788b693c16edeec1fd09ff0882a85a1c21e8cf5e1",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_amd64.tar.gz",
+      "sha256": "bb0d85898d621e8d2d7ecf1ebf49561c4a6258d1d964bc29acb7002a72c14190",
       "bin": "support-bundle",
       "files": [
         {

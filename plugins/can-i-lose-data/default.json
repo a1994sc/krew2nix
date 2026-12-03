@@ -1,0 +1,52 @@
+{
+  "plugin": "can-i-lose-data",
+  "version": "v0.4.0",
+  "homepage": "https://github.com/mochiwright/can-i-lose-data",
+  "description": "Takes a ServiceAccount and reports every PersistentVolumeClaim it can make\nunrecoverable, with a proof path. It joins RBAC (including the identities\nthe account can become: other ServiceAccounts, impersonation, tokens, bind\nand escalate) with PV reclaim policies, VolumeSnapshots and Velero\nbackups. It is read-only and never acts as the account it analyses.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_darwin_arm64.tar.gz",
+      "sha256": "5ab6314d967f9603c5a34e7b45f0f031128b2cc1a876337778f4a860a24f85c8",
+      "bin": "can-i-lose-data",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_linux_arm64.tar.gz",
+      "sha256": "f850d1aa824c8d30fe09287fa5e99fab6c816e3706e116751f6ffdb3ece0e35d",
+      "bin": "can-i-lose-data",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_darwin_amd64.tar.gz",
+      "sha256": "a5babba9dfbb3bb4dea010074561bed5112171da25b7ee907d06b87e1b1eef49",
+      "bin": "can-i-lose-data",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_linux_amd64.tar.gz",
+      "sha256": "c44eec2c98fd162750b1fc4ad2360e2196d2b641b6c71306ad6fa0a672256160",
+      "bin": "can-i-lose-data",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}
