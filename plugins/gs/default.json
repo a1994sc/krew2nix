@@ -1,12 +1,12 @@
 {
   "plugin": "gs",
-  "version": "v8.0.1",
+  "version": "v8.0.3",
   "homepage": "https://github.com/giantswarm/kubectl-gs",
   "description": "Simplifies creating clusters and node pools via Giant Swarm\nmanagement clusters, as well as installing app catalogs and apps.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-darwin-arm64.tar.gz",
-      "sha256": "ba030129e885bcfdc340d175b78b9a7905f276b62f3e16f8e792a74eb5cc4307",
+      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-darwin-arm64.tar.gz",
+      "sha256": "a0318c27d7231bdf9a77b122b41f0092aafeba17f110deaa615885d889519361",
       "bin": "kubectl-gs",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-linux-arm64.tar.gz",
-      "sha256": "4862a63f834c29eed3c8977589f19e9bc05079f085a90bb9e2559280ae682d03",
+      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-linux-arm64.tar.gz",
+      "sha256": "fa0cbb7b513f004e219abfb7fbb2214c4117e5bf5e1afd8c68cb29252721b25f",
       "bin": "kubectl-gs",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-darwin-amd64.tar.gz",
-      "sha256": "cfb97b53a3e4d1b7ce0d728e7504c9560d0723964f34f5e08d5f303d30142425",
+      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-darwin-amd64.tar.gz",
+      "sha256": "518a47475389a4d1a4c76b2ff98a2e0aed0ee30783c2cb13e9a7d860523ae004",
       "bin": "kubectl-gs",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-linux-amd64.tar.gz",
-      "sha256": "5f2b314d19575be3d332c9c8cca4ec3b44041e35d7bc859c4f7bc658bf490783",
+      "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-linux-amd64.tar.gz",
+      "sha256": "2300d38a28e7cb9e01c7ba82e43fbe82b6ab6b8338c6bc25a2a21852517e5013",
       "bin": "kubectl-gs",
       "files": [
         {
