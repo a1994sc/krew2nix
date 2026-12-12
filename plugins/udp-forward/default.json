@@ -1,0 +1,52 @@
+{
+  "plugin": "udp-forward",
+  "version": "v0.3.0",
+  "homepage": "https://github.com/Hexay/kubectl-udp-forward",
+  "description": "Forwards local UDP ports to a pod, the way kubectl port-forward does for\nTCP. A small relay is injected into the target pod as an ephemeral\ncontainer, so it shares the pod's network namespace and reaches UDP\nlisteners bound to 127.0.0.1. Traffic goes over an ordinary\npods/portforward connection, one stream per local UDP peer, with\ndatagram boundaries preserved. Targets can be pods, workloads or\nservices; for workloads and services it keeps a standby relay in a\nsecond pod and follows rolling updates. It can also forward TCP ports\nthrough the same relay, and reach other hosts as seen from the pod.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_darwin_arm64.tar.gz",
+      "sha256": "487842487e4adea7b966fd36224fc52689668c0862aec0ff19c4691a54dbf517",
+      "bin": "kubectl-udp_forward",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_linux_arm64.tar.gz",
+      "sha256": "ba8d7ee23365d7213af041da800607e82a400af6a0a44ca5a27b02861906ad3a",
+      "bin": "kubectl-udp_forward",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_darwin_amd64.tar.gz",
+      "sha256": "3bb85e9c446734600ac980d9f52c9e1b7416f43accf3747cda54df51fc4973f1",
+      "bin": "kubectl-udp_forward",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_linux_amd64.tar.gz",
+      "sha256": "742972c1a782d48b26e6c8f2fccd384495a382ad4baa27019484b7388e017470",
+      "bin": "kubectl-udp_forward",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

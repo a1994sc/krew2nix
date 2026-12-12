@@ -1,12 +1,12 @@
 {
   "plugin": "kueue",
-  "version": "v0.21.0",
+  "version": "v0.21.1",
   "homepage": "https://kueue.sigs.k8s.io/docs/reference/kubectl-kueue/",
   "description": "The kubectl-kueue plugin, kueuectl, allows you to list, create, resume\nand stop kueue resources such as clusterqueues, localqueues and workloads.\n\nSee the documentation for more information: https://kueue.sigs.k8s.io/docs/reference/kubectl-kueue/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-arm64.tar.gz",
-      "sha256": "05312cd2436b58ed43dff4431c8bf9d892b35d325f9b05c9e39be8c82603d48a",
+      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-arm64.tar.gz",
+      "sha256": "7fe04faa063a729ff5d0f13c6d8069b193f5ad8d80c2062a132a9af0120c2986",
       "bin": "kubectl-kueue",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-arm64.tar.gz",
-      "sha256": "9c6336c8e46b8d15804eb62b6fc6f5c1486fccaa7eee8c981401d9438b5fd6cd",
+      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-arm64.tar.gz",
+      "sha256": "5edbc9ba9262446bbbe5d7bdee19a969e6c14f2bca3af0af7e2097cbab62a3ad",
       "bin": "kubectl-kueue",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-amd64.tar.gz",
-      "sha256": "1ec75f0debfe36aaef3f1ba5abc3f49a69240b6d418cecfe282f08439b32a729",
+      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-amd64.tar.gz",
+      "sha256": "9217667c3d2c50e8fa8b915639a4d97aad40552f91a159e112f5628b39ea8ebc",
       "bin": "kubectl-kueue",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-amd64.tar.gz",
-      "sha256": "47077f14739883b6cdb02fca5ca47f87923c2ab7889598c5760e78e22e14afc2",
+      "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-amd64.tar.gz",
+      "sha256": "a8b67acdeed0454adfbbe30790de7522b46c93762f7c8c642393dfe6a4811842",
       "bin": "kubectl-kueue",
       "files": [
         {

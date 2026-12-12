@@ -1,12 +1,12 @@
 {
   "plugin": "moco",
-  "version": "v0.38.0",
+  "version": "v0.39.0",
   "homepage": "https://github.com/cybozu-go/moco",
   "description": "kubectl-moco is a kubectl plugin for controlling MySQL clusters created by the MySQL operator MOCO.\nMOCO is a MySQL operator on Kubernetes.\nIts primary function is to manage MySQL clusters using GTID-based semi-synchronous replication.\nIt does not manage group replication clusters.\nRead more documentation at: https://cybozu-go.github.io/moco/index.html\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/cybozu-go/moco/releases/download/v0.38.0/kubectl-moco_v0.38.0_darwin_arm64.tar.gz",
-      "sha256": "79b03b020b6a9839eb9c1dbea36bc62bfb9e9fc1ca0876129e47778e4e294602",
+      "url": "https://github.com/cybozu-go/moco/releases/download/v0.39.0/kubectl-moco_v0.39.0_darwin_arm64.tar.gz",
+      "sha256": "33d941ee31f7a4a224b75dde929af4e7864dfa06c41928b5eba917cfb35f962d",
       "bin": "kubectl-moco",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/cybozu-go/moco/releases/download/v0.38.0/kubectl-moco_v0.38.0_linux_arm64.tar.gz",
-      "sha256": "ad31e74a5a47aff13bcd9feadec32203df2f5bec91e5d7848de27b1f838be14c",
+      "url": "https://github.com/cybozu-go/moco/releases/download/v0.39.0/kubectl-moco_v0.39.0_linux_arm64.tar.gz",
+      "sha256": "a5468dd0068eb4d5d46f53b1738bbebe52afb22a47f84fa2f44be55aa12c9930",
       "bin": "kubectl-moco",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/cybozu-go/moco/releases/download/v0.38.0/kubectl-moco_v0.38.0_darwin_amd64.tar.gz",
-      "sha256": "550cb07b1ba1d5c40e9dabbd08ff43d38e0e722002de192b50eb9bac138d6534",
+      "url": "https://github.com/cybozu-go/moco/releases/download/v0.39.0/kubectl-moco_v0.39.0_darwin_amd64.tar.gz",
+      "sha256": "952e582644a91270ef70db91684474ef4b5bebe2e6911a51f4a82d45e78e3927",
       "bin": "kubectl-moco",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/cybozu-go/moco/releases/download/v0.38.0/kubectl-moco_v0.38.0_linux_amd64.tar.gz",
-      "sha256": "9f8a6edf534cec35307fef185d829439bdf7ed9c33cdbf8897026ee1b359b36d",
+      "url": "https://github.com/cybozu-go/moco/releases/download/v0.39.0/kubectl-moco_v0.39.0_linux_amd64.tar.gz",
+      "sha256": "14cd825762b447e7aa803e19d35d2add58dce96371a3562bac5253c8cbb407e0",
       "bin": "kubectl-moco",
       "files": [
         {

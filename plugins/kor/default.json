@@ -1,12 +1,12 @@
 {
   "plugin": "kor",
-  "version": "v0.7.1",
+  "version": "v0.7.2",
   "homepage": "https://github.com/yonahd/kor",
   "description": "This plugin shows unused Kubernetes resources (namespaced or cluster-scoped).\nIt provides additional capabilities such as exporting Prometheus metrics,\ndeleting unused resources, and more!\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Darwin_arm64.tar.gz",
-      "sha256": "6ac7849459e83d708e472716e4d05233f1a2229020fba3ef30c7bda64277447c",
+      "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_arm64.tar.gz",
+      "sha256": "844e4f080013693a750af5f8c0fdb9c466e16f3f0cbb8f343a025b0f55f66f85",
       "bin": "kor",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Linux_arm64.tar.gz",
-      "sha256": "146328dc0f37b4139b0ac767e900d5cd1e5825f78278ddefb29bdd2f3383d61d",
+      "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_arm64.tar.gz",
+      "sha256": "5a31e5e8598ab11f867fb38217014864bde974340e7ebecb1686352412161511",
       "bin": "kor",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Darwin_x86_64.tar.gz",
-      "sha256": "1b6a65ff78c2c976533d736216dc34fcbc2a1f7d97c85395d2b627088d2c2f5e",
+      "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_x86_64.tar.gz",
+      "sha256": "d85b0fbdb344ddb5af5494b6d9d79094fcd3ee85debf461e0f7950bb3593909c",
       "bin": "kor",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Linux_x86_64.tar.gz",
-      "sha256": "226bf7566b87e1c88f7fa872cb9abaf51d8bb78b0720dceb5837d1ccfed582a1",
+      "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_x86_64.tar.gz",
+      "sha256": "42418d448f2f6378eb90e2ec781dcef6fbe4d2a58aed0a969759424c7fda4958",
       "bin": "kor",
       "files": [
         {

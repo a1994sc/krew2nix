@@ -1,12 +1,12 @@
 {
   "plugin": "glance",
-  "version": "v0.4.3",
+  "version": "v0.5.1",
   "homepage": "https://gitlab.com/davidxarnold/glance",
   "description": "Glance is a kubectl plugin that displays cluster resource allocation and utilization.\n\nIt allows you to quickly view:\n- Node resource allocation (CPU and memory)\n- Pod resource requests and limits\n- Cluster-wide totals\n- Cloud provider node information (optional)\n\nFeatures:\n- Multiple output formats (text, pretty, JSON, charts)\n- Human-readable and exact value display\n- Label and field selectors\n\nUsage:\n  kubectl glance                    # Default view\n  kubectl glance -o pretty          # Colored output\n  kubectl glance -o json            # JSON format\n  kubectl glance --selector tier=app # Filter by labels\n  kubectl glance -c                 # Include cloud provider info\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.4.3/kubectl-glance-0.4.3-darwin-arm64.tar.gz",
-      "sha256": "2b147ec04e90813b2044a4503c6f4777d4a1aa5c784d99a72f5d9ea25169a542",
+      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.5.1/kubectl-glance-0.5.1-darwin-arm64.tar.gz",
+      "sha256": "cbfa8c3574ea8bb3bff23b30b1566e726b47866ca5688a6328b1b519776762ad",
       "bin": "kubectl-glance",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.4.3/kubectl-glance-0.4.3-linux-arm64.tar.gz",
-      "sha256": "689cd8eb10e699b88b3daffcd06519a16221cec90da072350dff40593031a616",
+      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.5.1/kubectl-glance-0.5.1-linux-arm64.tar.gz",
+      "sha256": "df44d9243502fb6d1c604e6ccd1a381271ba680f594f3abe237d1ee3e8c23310",
       "bin": "kubectl-glance",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.4.3/kubectl-glance-0.4.3-darwin-amd64.tar.gz",
-      "sha256": "8a4a4f336e9f59d97114be3cde188d3efd95d97628a1b62bc288cc8466f6315a",
+      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.5.1/kubectl-glance-0.5.1-darwin-amd64.tar.gz",
+      "sha256": "bb1599ce3c31ddebed08dae3406253b8a6f50bf93a8c2c0b282723a9c0a52309",
       "bin": "kubectl-glance",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.4.3/kubectl-glance-0.4.3-linux-amd64.tar.gz",
-      "sha256": "56e10bf5c683f3bea0a4e3e3b7f12c86d44d4a55428712dd01eeea3cce3a9063",
+      "url": "https://github.com/DavidXArnold/glance/releases/download/v0.5.1/kubectl-glance-0.5.1-linux-amd64.tar.gz",
+      "sha256": "4f9c62b418e9a5edee12407eef39781e3d52b2fc05da0c5cd781d6606a944788",
       "bin": "kubectl-glance",
       "files": [
         {
