@@ -1,12 +1,12 @@
 {
   "plugin": "broadcast",
-  "version": "v0.1.2",
+  "version": "v0.1.3",
   "homepage": "https://github.com/kumarprabhashanand/pod-broadcast",
   "description": "Sends one HTTP request to every ready pod of a Service, workload or label\nselector, and shows each pod's result with an exit code for scripts.\n\nA request to a Service normally goes to only one pod, which isn't enough\nwhen every pod has to get it. The plugin also has built-in shortcuts for\ncommon Spring Boot tasks, like clearing caches and changing log levels.\n\nRequests go through the API server's pod proxy with your own credentials,\nso nothing has to be installed in the cluster.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_darwin_arm64.tar.gz",
-      "sha256": "a4634124c11cf00b2776c450f5f8605a14977b87141c8f11c7c44d431582a380",
+      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_arm64.tar.gz",
+      "sha256": "0ce89db377310baa71021829e6df940b500b70931dda77a9fc112c15cce33226",
       "bin": "kubectl-broadcast",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_linux_arm64.tar.gz",
-      "sha256": "f11a6e8b5187f28326e4378d4759a030766e68428b81c2b646a1216d4bcebc99",
+      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_arm64.tar.gz",
+      "sha256": "73aefbb29fb053c381b6e5aa3eb99d1487d30c94d93c870bee294ae0fde0270a",
       "bin": "kubectl-broadcast",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_darwin_amd64.tar.gz",
-      "sha256": "95ae01fec438020552492b9c8760110bee42cc76c78f80d4ba52408531684547",
+      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_amd64.tar.gz",
+      "sha256": "47f7c300440fe6ed4becf0c42cd53c22f0c25d142c0b65285b5bd0fd66c7b61a",
       "bin": "kubectl-broadcast",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_linux_amd64.tar.gz",
-      "sha256": "4b3fcfbca3ec99eb3b858824398348ce85d94cf35c550b803ffff6b50a1af54d",
+      "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_amd64.tar.gz",
+      "sha256": "fed66ac00957f8ed9d93326229a14f3974b4067dc396596985a3343650c7babc",
       "bin": "kubectl-broadcast",
       "files": [
         {
