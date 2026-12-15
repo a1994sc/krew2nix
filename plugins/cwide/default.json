@@ -1,12 +1,12 @@
 {
   "plugin": "cwide",
-  "version": "v0.9.6",
+  "version": "v0.9.7",
   "homepage": "https://github.com/reborn1867/kubectl-cwide",
   "description": "kubectl-cwide is a Kubernetes plugin that enhances the kubectl command-line tool by providing a customizable wide output format for Kubernetes objects. It allows users to define custom column templates(both jsonpath and go template are supported) to tailor the output to their specific needs. With kubectl-cwide, users can easily modify, extend, or alias the output format and share these configurations with their team members. This makes it a powerful tool for improving the readability and usability of Kubernetes object data in various workflows.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Darwin_arm64.tar.gz",
-      "sha256": "5ef9f6320ebe084608371ae3498684b070cfb1f88021ccc01df0e7aedff86f37",
+      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_arm64.tar.gz",
+      "sha256": "63a0376aa40b5128c313e360540069812de5f8a21d720c204cd46db54f638828",
       "bin": "kubectl-cwide",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Linux_arm64.tar.gz",
-      "sha256": "8a689f7e99cf458e03d5634685557d5fb0bc0635eaf3ac263ecc6b92fe95031a",
+      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_arm64.tar.gz",
+      "sha256": "c3fa94cf46cc1997bb21f7916794e9034ad9940256581a75e9801409fedc4683",
       "bin": "kubectl-cwide",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Darwin_x86_64.tar.gz",
-      "sha256": "7ef1d4fcf16b50b30660fa5684ab7ecc51db2108118118ff7c3e7fbc47e9ae10",
+      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_x86_64.tar.gz",
+      "sha256": "5d824bbaddc01a22123767b78fe647f189bf87be2d09a027a1d68ff43527af1c",
       "bin": "kubectl-cwide",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Linux_x86_64.tar.gz",
-      "sha256": "1539099cb4343125410b32577de6e3a2c9f1634f318f8383a47a5268e510447a",
+      "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_x86_64.tar.gz",
+      "sha256": "8caf0058e48b7725a6a7dfd12854c0017e9071b11ebc64ef67f45cfc72e818ca",
       "bin": "kubectl-cwide",
       "files": [
         {

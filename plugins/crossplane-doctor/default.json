@@ -1,0 +1,68 @@
+{
+  "plugin": "crossplane-doctor",
+  "version": "v0.4.0",
+  "homepage": "https://github.com/efekaya-devops/crossplane-doctor",
+  "description": "Finds Crossplane managed resources that are stuck, for example ones that\ncannot be deleted or that carry an external-create-failed annotation,\nand explains how to unstick them. Also lints compositions.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.4.0/crossplane-doctor_v0.4.0_darwin_arm64.tar.gz",
+      "sha256": "bbca7e0d170ad4f457dc46bcc4ab29f70597bcdd01360622e0cb7d04205abab8",
+      "bin": "crossplane-doctor",
+      "files": [
+        {
+          "from": "crossplane-doctor",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.4.0/crossplane-doctor_v0.4.0_linux_arm64.tar.gz",
+      "sha256": "235d258e02d190ac6d572b4510c7a81355bdf78c3451f039043f35dd7637fcb2",
+      "bin": "crossplane-doctor",
+      "files": [
+        {
+          "from": "crossplane-doctor",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.4.0/crossplane-doctor_v0.4.0_darwin_amd64.tar.gz",
+      "sha256": "3eef2946c727d8372bfc103a3921485a3cdecc5deaa42f8056d47bc3c20d8b18",
+      "bin": "crossplane-doctor",
+      "files": [
+        {
+          "from": "crossplane-doctor",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.4.0/crossplane-doctor_v0.4.0_linux_amd64.tar.gz",
+      "sha256": "6303839b5ee6b46d8a808651eea8f3a890767b63e3bb1eddc57cffae08da9af8",
+      "bin": "crossplane-doctor",
+      "files": [
+        {
+          "from": "crossplane-doctor",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

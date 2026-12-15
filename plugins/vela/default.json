@@ -1,12 +1,12 @@
 {
   "plugin": "vela",
-  "version": "v1.11.2",
+  "version": "v1.12.0",
   "homepage": "https://kubevela.io",
   "description": "kubectl vela is a kubectl plugin from the KubeVela project. KubeVela is\na modern application platform that is fully self-service, and adapts to\nyour needs when you grow. This plugin allows you to better view, manage\nand maintain KubeVela applications.",
   "archSrc": {
     "x86_64-darwin": {
-      "url": "https://github.com/oam-dev/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-amd64.tar.gz",
-      "sha256": "71f50031f95b664598743498626e8c6d915298f94cd57af2cc14a1e3ddadc8dd",
+      "url": "https://github.com/oam-dev/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-amd64.tar.gz",
+      "sha256": "7bf8b4064f4e35cee05fc2fd4eab692a9e3325b894ce482dd6085cdf18a2c68a",
       "bin": "kubectl-vela",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/oam-dev/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-amd64.tar.gz",
-      "sha256": "a2a623eb0c62dbfdff6da56bd165b99ec884532f4bfaef118a8300ded36f6b4e",
+      "url": "https://github.com/oam-dev/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.tar.gz",
+      "sha256": "25360abd2a8763dc3e2721236446f75c07d32b69991997433a87ae638c6fffee",
       "bin": "kubectl-vela",
       "files": [
         {
