@@ -1,12 +1,12 @@
 {
   "plugin": "accurate",
-  "version": "v2.1.0",
+  "version": "v2.2.0",
   "homepage": "https://github.com/cybozu-go/accurate",
   "description": "kubectl-accurate is a subcommand of kubectl to manage Accurate features.\nAccurate is a Kubernetes controller for multi-tenancy.\nIt propagates resources between namespaces accurately and allows tenant users to create/delete sub-namespaces.\nRead more documentation at: https://cybozu-go.github.io/accurate/index.html\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_darwin_arm64.tar.gz",
-      "sha256": "075eaefdeca90c8ca71bb19eca3c5013df6aab4f1e9f050bb3393ccc351250ba",
+      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_darwin_arm64.tar.gz",
+      "sha256": "35e1bb1b1a84fac96d7c8fec3a69c0902b4d177796a8ca64f5dc3f36886f4c81",
       "bin": "kubectl-accurate",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_linux_arm64.tar.gz",
-      "sha256": "2f663fcdb0feec03a67803816a88f8a0d6ff9e6005585eb6f107a15e1679f903",
+      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_linux_arm64.tar.gz",
+      "sha256": "ceae4bba46d19828167547e5c16c2345eb643352bdd7014ebb3705e909310f76",
       "bin": "kubectl-accurate",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_darwin_amd64.tar.gz",
-      "sha256": "b0845d6a69b20d7d4886128b3d5b28ba5d7f6c31c1bc1e18b37fe2bd14fe4b1a",
+      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_darwin_amd64.tar.gz",
+      "sha256": "b860d84020af045e133e0a5a1512bde69f108f6340241853201d719d3c903b3d",
       "bin": "kubectl-accurate",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_linux_amd64.tar.gz",
-      "sha256": "eb4b50f2ac8c1ed25989dde56a009c096b6a607b356f551ac6b1e120fd5776d2",
+      "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_linux_amd64.tar.gz",
+      "sha256": "34c0a9eaf5dad12a71ef9cd419ef4dfcb05055b0b7f7ad8a82c5a7879e67afa3",
       "bin": "kubectl-accurate",
       "files": [
         {

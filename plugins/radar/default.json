@@ -1,12 +1,12 @@
 {
   "plugin": "radar",
-  "version": "v1.24.0",
+  "version": "v1.24.1",
   "homepage": "https://github.com/skyhook-io/radar",
   "description": "Radar provides real-time visibility into your Kubernetes cluster.\n\nFeatures:\n- Topology visualization of resources and their relationships\n- Service traffic maps showing network connections\n- Event timeline with resource change history\n- Resource browser with YAML editing\n- Helm release management\n- Pod logs and terminal exec\n- Port forwarding\n\nLocal-first. No account required. No cloud dependency.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_arm64.tar.gz",
-      "sha256": "ba2e4bbef4953696d5aa6959cbcf3713aa4a35da7dd94178eef419750ffbd626",
+      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_darwin_arm64.tar.gz",
+      "sha256": "5a635f8612a47b5896409a3c26343e8760c92fffc58d36c92ccb426e33c5f18c",
       "bin": "kubectl-radar",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_arm64.tar.gz",
-      "sha256": "692f80db82624ffb9f277be705632fbe1c740124b2ca72c78a4804cdd2c7b58e",
+      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_linux_arm64.tar.gz",
+      "sha256": "6cd8fb377d623586779a9ba1a8f76dd61150865e9ea17d01611062cfe190ed8f",
       "bin": "kubectl-radar",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_amd64.tar.gz",
-      "sha256": "b9a10049582fae6347e3a3bcc2f4128e7284c951476bd5ecc04a4df15c99b797",
+      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_darwin_amd64.tar.gz",
+      "sha256": "4851e78b0ee9ae9a8b20db39033680e95a796817004d69eed88274673bd1a1e8",
       "bin": "kubectl-radar",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_amd64.tar.gz",
-      "sha256": "b3b5e0190cf732ace86395a7052067f54943df56f33b14d91577460d550ce6ca",
+      "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_linux_amd64.tar.gz",
+      "sha256": "e38c82c0950c7d398621f6857cfa3e02ebc8db8d7283771683f7e6ed1423648b",
       "bin": "kubectl-radar",
       "files": [
         {
