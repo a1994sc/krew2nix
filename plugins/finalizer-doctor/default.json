@@ -1,12 +1,12 @@
 {
   "plugin": "finalizer-doctor",
-  "version": "v0.1.11",
+  "version": "v0.2.0",
   "homepage": "https://github.com/alexremn/finalizer-doctor",
   "description": "Pinpoints the finalizer and the dead controller / APIService blocking\ndeletion, cleans truly-orphaned resources first, and clears finalizers only\nas a gated last resort. Dry-run and explain by default.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_arm64.tar.gz",
-      "sha256": "dc7c60e47940b5790255220c653a080d775d3fda3248209fd54869ed7a41188e",
+      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_darwin_arm64.tar.gz",
+      "sha256": "83734763c07a096551978e0ec2cdb87d62cfd669dc5c45ba18227216f8ef07c0",
       "bin": "kubectl-finalizer_doctor",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_arm64.tar.gz",
-      "sha256": "b2364b7b70a54e9323a43a3e933720f0741dd186bc613f8d89fcd291d8cceab2",
+      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_linux_arm64.tar.gz",
+      "sha256": "5cf281408d220416b5ab85d095b5162f69d3ca7807c4acaf4bd4d59b2f88584d",
       "bin": "kubectl-finalizer_doctor",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_amd64.tar.gz",
-      "sha256": "5ba488f61b7bd4fb020f55f4c986a3ea69ef2d2e839cef14d9102790abbb9175",
+      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_darwin_amd64.tar.gz",
+      "sha256": "33901343f439090dca54f42ee1a7b08441566a334b1f023618ebe135c26ba683",
       "bin": "kubectl-finalizer_doctor",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_amd64.tar.gz",
-      "sha256": "0c4f4a7a671ee16be86fcd1ea50e4bc799a3b0a6bea340e4eefd00f943eec78a",
+      "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_linux_amd64.tar.gz",
+      "sha256": "a9d340396d0f3df1092e29364b79ef2da40dfae5def3a1af6cec0729cace0b30",
       "bin": "kubectl-finalizer_doctor",
       "files": [
         {
