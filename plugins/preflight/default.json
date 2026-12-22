@@ -1,12 +1,12 @@
 {
   "plugin": "preflight",
-  "version": "v0.135.0",
+  "version": "v0.135.2",
   "homepage": "https://github.com/replicatedhq/troubleshoot",
   "description": "This plugin executes application-specific preflight checks and conformance\ntests against a cluster, prior to installation of an application.\n\nApplication developers can create and host a Preflight manifest that\ndefines the minimum and desired Kubernetes environment for an application.\nBefore installing the application, a cluster admin can use this plugin to\nexecute the application preflight checksto identify any missing\ncomponents, configuration or incompatibilities between the cluster and the\ndesired environment.\n\nWhen executing Preflight tests, the test results will be displayed in a\nterminal-based UI on the workstation that executed the command.\n\nFor information on creating a Preflight manifest, view the documentation\nat https://troubleshoot.sh/docs/analyze/\n\nUsage:\n  $ kubectl preflight <uri/path>\n\n  where <uri/path> references a set of application preflight checks\n\n  For example:\n\n  $ kubectl preflight https://preflight.replicated.com\n\nFor additional options:\n  $ kubectl preflight --help\n\nDocumentation:\n  Full documentation on this plugin is available at:\n  https://troubleshoot.sh/docs/preflight/introduction/\n\n  For application developers writing collectors and analyzers:\n  https://troubleshoot.sh/docs/collect/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_darwin_all.tar.gz",
-      "sha256": "251e23a7a4db6475d162b1db008c824d288364d86d45b0a5e08a5ad00b6bf8eb",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/preflight_darwin_all.tar.gz",
+      "sha256": "0bf89158d6188550b0842f0c4b8c51f61d55418110d50d9f7fb29acbf1ac10ed",
       "bin": "preflight",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_arm64.tar.gz",
-      "sha256": "5e8319f0e13ab9d9836034de38f37cfe885bbb4811c4ece6a1614a3ab83c6c98",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/preflight_linux_arm64.tar.gz",
+      "sha256": "cad87d253b7912b47608304b12e40703424970054baf99baae8a6ed8b1a528be",
       "bin": "preflight",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_darwin_all.tar.gz",
-      "sha256": "251e23a7a4db6475d162b1db008c824d288364d86d45b0a5e08a5ad00b6bf8eb",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/preflight_darwin_all.tar.gz",
+      "sha256": "0bf89158d6188550b0842f0c4b8c51f61d55418110d50d9f7fb29acbf1ac10ed",
       "bin": "preflight",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_amd64.tar.gz",
-      "sha256": "2d7f8772a1e92a888c9b81bf5b7b7fdf6d6b52e2678bdd42c8fdb90cb9b07e4c",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/preflight_linux_amd64.tar.gz",
+      "sha256": "99ffae51e988a5853ce688cd0dd9e9b7d9aa789c88124663ec61020f9ec1c2a5",
       "bin": "preflight",
       "files": [
         {

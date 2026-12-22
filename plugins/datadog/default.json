@@ -1,12 +1,12 @@
 {
   "plugin": "datadog",
-  "version": "v1.32.0",
+  "version": "v1.33.0",
   "homepage": "https://github.com/DataDog/datadog-operator",
   "description": "The datadog kubectl plugin provides useful utilities to operate datadog-agent components\nvia the Datadog Operator and the DatadogAgent CRD.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.32.0/kubectl-datadog_1.32.0_darwin_arm64.zip",
-      "sha256": "4257a660544a9229c8591a9c0988b8f27fdfd665a4e28c25aacd9eb2aacc014e",
+      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.33.0/kubectl-datadog_1.33.0_darwin_arm64.zip",
+      "sha256": "b64cceeb2cacc3fd43c37c5f73874f99425b9f6f198111d58415f7257fb2b1f6",
       "bin": "kubectl-datadog",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.32.0/kubectl-datadog_1.32.0_linux_arm64.zip",
-      "sha256": "bba742d5d4df11d914980a1b79f1e868ae8c11bd301920548f12be688ec61885",
+      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.33.0/kubectl-datadog_1.33.0_linux_arm64.zip",
+      "sha256": "797bab7b49e09dfbb2689021ade43bbfcc91c76c1ccc9e0b115f7ba7633924f6",
       "bin": "kubectl-datadog",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.32.0/kubectl-datadog_1.32.0_darwin_amd64.zip",
-      "sha256": "73e851b829963dca84c09b4f4a37da02f8a9f2fc1a74e1c974a1249caed8fb62",
+      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.33.0/kubectl-datadog_1.33.0_darwin_amd64.zip",
+      "sha256": "37fb2083494238f0a104bebb0ff9abb7da56a3c48e83c0e561f902ff308cdcbb",
       "bin": "kubectl-datadog",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.32.0/kubectl-datadog_1.32.0_linux_amd64.zip",
-      "sha256": "93d99ab9ebf15edab5398f964da9bf087cebf2a3ea99ba693ade6f81f6acca88",
+      "url": "https://github.com/DataDog/datadog-operator/releases/download/v1.33.0/kubectl-datadog_1.33.0_linux_amd64.zip",
+      "sha256": "22bb1b1cbbe5b99244fcd113829d79abf6385f7d701a699aa011be4c7dd3c221",
       "bin": "kubectl-datadog",
       "files": [
         {

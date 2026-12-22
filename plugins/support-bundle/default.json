@@ -1,12 +1,12 @@
 {
   "plugin": "support-bundle",
-  "version": "v0.135.0",
+  "version": "v0.135.2",
   "homepage": "https://github.com/replicatedhq/troubleshoot",
   "description": "This plugin collects information about the cluster, and automatically\nredacts sensitive data from being collected. This can optionally include\napplication-specific data.  The plugin writes the collected files into a\nsingle archive named support-bundle.tar.gz. This archive can be manually\ninspected or uploaded to https://vendor.replicated.com for automated\nanalysis.\n\nApplication developers can create and host a Collector manifest that\ndefines information to be collected.\n\nFor information on creating a Collector manifest, view the documentation\nat https://troubleshoot.sh/docs/collect/\n\nUsage:\n  $ kubectl support-bundle <uri>\n\n  where <uri> references a set of application collectors\n\n  For example:\n\n  $ kubectl support-bundle https://troubleshoot.replicated.com\n\nFor additional options:\n  $ kubectl support-bundle --help\n\nDocumentation:\n  Full documentation on this plugin is available at:\n  https://troubleshoot.sh/docs/support-bundle/introduction/\n\n  For application developers writing collectors and analyzers:\n  https://troubleshoot.sh/docs/collect/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_darwin_all.tar.gz",
-      "sha256": "4b5beab8f3bb3b01823db75956b6623b84b76c00aa1e569567c3940742808d6f",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/support-bundle_darwin_all.tar.gz",
+      "sha256": "f340bb2c7529bb1ce02541a242b0bc7e965066b5c1162b961eeb0e8685ce925d",
       "bin": "support-bundle",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_arm64.tar.gz",
-      "sha256": "24970970fd41eed943d664c8492b7ac39574b70a5bdaf10223507d631fbd58cc",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/support-bundle_linux_arm64.tar.gz",
+      "sha256": "1912406d80d0aca029cfb0f74c744584a7739c183b39f4cd0e974c700d7c8575",
       "bin": "support-bundle",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_darwin_all.tar.gz",
-      "sha256": "4b5beab8f3bb3b01823db75956b6623b84b76c00aa1e569567c3940742808d6f",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/support-bundle_darwin_all.tar.gz",
+      "sha256": "f340bb2c7529bb1ce02541a242b0bc7e965066b5c1162b961eeb0e8685ce925d",
       "bin": "support-bundle",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_amd64.tar.gz",
-      "sha256": "f10d28249a3b637110e1b513b0aa7068cd21ea4ec2f5c62cf81da53c203b3be8",
+      "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.2/support-bundle_linux_amd64.tar.gz",
+      "sha256": "ac927f8e1e5ff59a12e1a22bde3081233d9443bdebb3cb6ff416da3bec84ae1c",
       "bin": "support-bundle",
       "files": [
         {

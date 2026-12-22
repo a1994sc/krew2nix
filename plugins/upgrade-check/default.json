@@ -1,12 +1,12 @@
 {
   "plugin": "upgrade-check",
-  "version": "v0.2.0",
+  "version": "v0.2.1",
   "homepage": "https://github.com/runtimez-com/kube-upgrade-check",
   "description": "Reports what an upgrade to a target Kubernetes version would break in the\ncluster you are pointed at: objects still written at an API version the\ntarget removes, control-plane and kubelet settings it refuses to start\nwith, in-tree volume plugins that stop mounting, node runtime and version\nskew, and whether add-ons such as Karpenter, ingress-nginx, cert-manager,\nArgo CD, CoreDNS and Istio support the version you are moving to.\n\nIt reads the cluster and writes nothing. No account and no agent, and no\ndata leaves the machine.\n\nRemoved APIs are found through managed fields, so an object is caught\nwhatever applied it, including server-side apply, operators and GitOps\ncontrollers that leave no last-applied annotation behind.\n\nEvery check that could not run is printed with the reason and a command to\nrun yourself, so a clean report cannot be one where half the checks were\nsilently skipped.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_arm64.tar.gz",
-      "sha256": "0bb267d28ef103f6450814efa5e930bf2599915baa511d60aec2f32fafd1ba8b",
+      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.1/kube-upgrade-check_0.2.1_darwin_arm64.tar.gz",
+      "sha256": "ba31c7ec7a23226153f301688adb43c2ea879f9320bfc5fdb004d23f024241ec",
       "bin": "kube-upgrade-check",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_arm64.tar.gz",
-      "sha256": "a979156b217ca0ece8aa49af07b4ff022abdc305bf6cc6b4a2f4531bb49a23e5",
+      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.1/kube-upgrade-check_0.2.1_linux_arm64.tar.gz",
+      "sha256": "20b3ea34f7c1be203bd8e94121d0877c9c49dcc3ae6e52e167cf084eff9799b6",
       "bin": "kube-upgrade-check",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_amd64.tar.gz",
-      "sha256": "26f7f9d87849ad79b8d807aa73020f6ea0a46be90a3aedbaf103c21c0a5f977e",
+      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.1/kube-upgrade-check_0.2.1_darwin_amd64.tar.gz",
+      "sha256": "9598b5d78a3e2e7f20ee51f00c6dfa20ae6ca32c44b32c15bd4ff4d2e854f87d",
       "bin": "kube-upgrade-check",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_amd64.tar.gz",
-      "sha256": "95590534f63157f5a6f2548f3100acdfa3675a99352acc83f1bfc0dc936c1057",
+      "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.1/kube-upgrade-check_0.2.1_linux_amd64.tar.gz",
+      "sha256": "5d5ad91df3465355f7c5cf4ea8c746e4291c69ea78e19968446313c73c31c2a1",
       "bin": "kube-upgrade-check",
       "files": [
         {

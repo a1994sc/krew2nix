@@ -1,12 +1,12 @@
 {
   "plugin": "fieldlord",
-  "version": "v0.2.0",
+  "version": "v0.7.0",
   "homepage": "https://github.com/alexremn/kubectl-fieldlord",
   "description": "Reads managedFields under Server-Side Apply to explain who owns each field,\nattribute ownership drift to a fieldManager, and predict (via a non-persisting\nserver-side dry-run) exactly what --force-conflicts would clobber. Deterministic,\nread-mostly, no LLM.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_darwin_arm64.tar.gz",
-      "sha256": "4c7beac3cbb781d2754f1f53d9fac9c057003fa4e60d0b6189b454014097c7b0",
+      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.7.0/kubectl-fieldlord_darwin_arm64.tar.gz",
+      "sha256": "07a66a40d4210102c623120efdcad4848c0b35c9488beac17a811d80fcc22848",
       "bin": "kubectl-fieldlord",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_linux_arm64.tar.gz",
-      "sha256": "6196fe3db161e685ff0c3f7a2d265b2e010f0cb39b00b36bc60ba401f9678cc3",
+      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.7.0/kubectl-fieldlord_linux_arm64.tar.gz",
+      "sha256": "f46609e69663525e35a8ca84fad70d6d5e1c2f6ffc62c31f58093bad4845bb1c",
       "bin": "kubectl-fieldlord",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_darwin_amd64.tar.gz",
-      "sha256": "485ac770371fd9823cd8e42a62f0b62c54009ca73a6f63be5a9e3f35810d8c54",
+      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.7.0/kubectl-fieldlord_darwin_amd64.tar.gz",
+      "sha256": "3ca663e7eea65d14dd13700cd7e81946ed520f6641cb025227e073bbac59e417",
       "bin": "kubectl-fieldlord",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_linux_amd64.tar.gz",
-      "sha256": "13c7a7c83794a3daff1ee198d20f225cc3771ae2997a8957c7ac2cc2dc3f65a0",
+      "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.7.0/kubectl-fieldlord_linux_amd64.tar.gz",
+      "sha256": "f34b6f90a407053316db2d0a3870c8b0a731a5b8865d8000076601b44a7a2230",
       "bin": "kubectl-fieldlord",
       "files": [
         {
