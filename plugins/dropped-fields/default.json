@@ -1,0 +1,52 @@
+{
+  "plugin": "dropped-fields",
+  "version": "v0.1.0",
+  "homepage": "https://github.com/Aanjney/kubectl-dropped-fields",
+  "description": "The API server accepts a field whose feature gate is off, and then removes it.\nkubectl apply reports success, also with a strict server-side dry run.\n\nThis plugin submits manifests as a server-side dry run, reports the fields that\nthe cluster would not store, and names the feature gate. It changes nothing.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_darwin_arm64.tar.gz",
+      "sha256": "5a5139875f58cbe34fb6bcc95e47b9def108848f08ed60ea6bbf633458fb0d2e",
+      "bin": "kubectl-dropped_fields",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_linux_arm64.tar.gz",
+      "sha256": "adae7bc3bef4f2f2a7836d0fffd3e356114ab2f301a11d615016bcfb88839d8d",
+      "bin": "kubectl-dropped_fields",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_darwin_amd64.tar.gz",
+      "sha256": "1d32b454089a5843177b55ad1c9a04cc3c75ce0961f8069e94f708ffd9e630b9",
+      "bin": "kubectl-dropped_fields",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_linux_amd64.tar.gz",
+      "sha256": "a87cb263e0b01e354acf71bf2164c388acaa9d3fb6944e5f4655f48fa9f105fd",
+      "bin": "kubectl-dropped_fields",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}
