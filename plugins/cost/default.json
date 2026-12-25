@@ -1,12 +1,12 @@
 {
   "plugin": "cost",
-  "version": "v0.6.6",
+  "version": "v0.7.0",
   "homepage": "https://github.com/kubecost/kubectl-cost",
   "description": "Uses Kubecost's API to gather and format cluster cost information broken\ndown by various aggregations like namespace, deployment, and label.\n\nKubecost is a cluster-side daemon that tracks the real cost of Kubernetes\nresources by combining resource utilization monitoring with your provider's\ncost data. Kubecost support GCP/GKE, AWS/EKS, Azure/AKS, and custom\n(including on-prem) \"providers\" via user-specified pricing sheets.\n\nWebsite: https://www.kubecost.com/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-darwin-arm64.tar.gz",
-      "sha256": "bb58cb6c4a8b3d6a4a2152bb1f469601b0fbd57d5784a77bd3b9df864d59a375",
+      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-darwin-arm64.tar.gz",
+      "sha256": "53714ef11eb4ac47213cad9347bbec9a87d8663de0df7850625516d287fa6c97",
       "bin": "kubectl-cost",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-darwin-amd64.tar.gz",
-      "sha256": "f0e11734dd683d688ff1f47ed5d087f7eaad2761b0ef2281ebbd2f54ee670865",
+      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-darwin-amd64.tar.gz",
+      "sha256": "fc4566f2fd490345a92dc1ed962bfce681d38d3e5fa412154ab528d47bb5cedc",
       "bin": "kubectl-cost",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-linux-amd64.tar.gz",
-      "sha256": "1b9a768763b3a0dbcd8570935ad60c376542f137550abe049dd63fcec68a0eaf",
+      "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-linux-amd64.tar.gz",
+      "sha256": "4d608b38b2e43a5b17c114972ec622ad9746931623e7cef3e50355eba40a1b73",
       "bin": "kubectl-cost",
       "files": [
         {

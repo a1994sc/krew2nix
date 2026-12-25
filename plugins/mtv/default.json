@@ -1,12 +1,12 @@
 {
   "plugin": "mtv",
-  "version": "v0.3.41",
+  "version": "v0.3.44",
   "homepage": "https://github.com/yaacov/kubectl-mtv",
   "description": "kubectl-mtv is a kubectl plugin for migrating virtual machines to KubeVirt using Forklift.\nIt helps migrate VMs from vSphere, oVirt, OpenStack, and OVA to Kubernetes/OpenShift\nwith advanced query capabilities, mapping management, and migration planning.\n\nFeatures:\n- Multi-Platform Support: Migrate from vSphere, oVirt, OpenStack, and OVA\n- Flexible Mapping: Use existing mappings, inline pairs, or automatic defaults\n- Advanced Queries: Filter and search inventory with powerful query language\n- VDDK Support: Optimized VMware disk transfers\n- Real-time Monitoring: Track migration progress live\n- Warm Migrations: Minimize downtime for critical systems\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-arm64.tar.gz",
-      "sha256": "9e8d3227f38dcb0f227c11020463bc3feb20c58a6d80567df5c5db6d51dd1f77",
+      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-darwin-arm64.tar.gz",
+      "sha256": "58f1cee130f96d3b968b7e16b644ec5be048f662a7dcd58486b2e5d2a2408608",
       "bin": "kubectl-mtv",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-arm64.tar.gz",
-      "sha256": "e4b1cf4281470352c9aab9496691db6092d38bcc4da086c37ee275aedbb66d70",
+      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-linux-arm64.tar.gz",
+      "sha256": "320cc61678c22396dd3e41b65bccacd44f1aba8be043ffa4fa978716ad321102",
       "bin": "kubectl-mtv",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-amd64.tar.gz",
-      "sha256": "2d744c227bfb5de9299d11cdcfa11867294f6986ca9a6619aa29433790418085",
+      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-darwin-amd64.tar.gz",
+      "sha256": "d6b998add5b48da712048c25e9ee804b20d84a988404a3979742b57842a5b5fd",
       "bin": "kubectl-mtv",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-amd64.tar.gz",
-      "sha256": "cea38f3453561b6fe027e5b23b3d413764a49372ec7182ec2cfbe42f9ee49c9d",
+      "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-linux-amd64.tar.gz",
+      "sha256": "e3cddadb07942b911cbee97c2d317234deb4a79665b2f9be22080379b804adf4",
       "bin": "kubectl-mtv",
       "files": [
         {
