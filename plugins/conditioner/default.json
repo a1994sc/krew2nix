@@ -1,12 +1,12 @@
 {
   "plugin": "conditioner",
-  "version": "v1.6.6",
+  "version": "v1.7.0",
   "homepage": "https://github.com/devbytes-cloud/conditioner",
   "description": "Conditioner allows you to add, update, or remove conditions on Kubernetes nodes. It's a handy tool for cluster administrators to manage node status conditions effectively.",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_arm64.tar.gz",
-      "sha256": "87c82c3433fffc48d3dc33cd2583abc6d97b84540e25815d85ab16d90f07c73d",
+      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_arm64.tar.gz",
+      "sha256": "12c14751b9e3d47f7b6165c2d39afa7f783a5a9bad8ac108a7b2d8ababa871d2",
       "bin": "kubectl-conditioner",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_arm64.tar.gz",
-      "sha256": "75553ba167d54c94c1c30540bbf314e419e7e2138bd3fe6adbc85b7dc7f10060",
+      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_arm64.tar.gz",
+      "sha256": "3c07d46c4f19dba78430689459bfeeec33b28de1d9ac91765c7e48e650e1ca4a",
       "bin": "kubectl-conditioner",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_x86_64.tar.gz",
-      "sha256": "0dd45b6b134c8a67ff401f6ca2de4caf73a32d87d4e0693feb2d91afcc790de8",
+      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_x86_64.tar.gz",
+      "sha256": "af4c1dd5fa76efb6eb2e7dbe4ecdb7f9615e2520eea5234d4dcb8b68ea85e45f",
       "bin": "kubectl-conditioner",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_x86_64.tar.gz",
-      "sha256": "29306fce69197597f3042760bba16c0df461494b12e5b93f44c00e2c5af70521",
+      "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_x86_64.tar.gz",
+      "sha256": "3b89d479619dfcc92d7e3d501d2fe35f0ed60db5cccaa9b473dc7471a551461b",
       "bin": "kubectl-conditioner",
       "files": [
         {
