@@ -1,12 +1,12 @@
 {
   "plugin": "wild",
-  "version": "v1.0.12",
+  "version": "v1.1.0",
   "homepage": "https://github.com/alex-vee-sh/kube-wild",
   "description": "kubectl-wild adds simple wildcard matching and safety features for resource names,\nthen delegates to kubectl for output and actions.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_darwin_arm64.tar.gz",
-      "sha256": "720e27e2490f59c3d4d9779d0f08384401ff0e1f980a58952100f5cb65db56bf",
+      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_darwin_arm64.tar.gz",
+      "sha256": "841617e8d59f8d8ac10f0e9f43123fbfd9b761b1e1d142fe2f060ae5627f45f0",
       "bin": "kubectl-wild",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_linux_arm64.tar.gz",
-      "sha256": "eb3d43d029469d8d58b1ac7510372c6d24897ba52947627a8ff080ddc7c4f50e",
+      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_linux_arm64.tar.gz",
+      "sha256": "12710e575a96a6b95a6e165c8b7de9416e5c014b0bb43b26f23baa189431d3f0",
       "bin": "kubectl-wild",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_darwin_amd64.tar.gz",
-      "sha256": "386023176307c6d67003f05c8ff6c1e09ac97bf397034540b21465836a4ec99e",
+      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_darwin_amd64.tar.gz",
+      "sha256": "b862e6a92890f6e77ac93ea526ae9c915f223196ad7250d132fcf6c03d0ffc0e",
       "bin": "kubectl-wild",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_linux_amd64.tar.gz",
-      "sha256": "4ba2f553b2bcacb1a76b3f0f17dadfd3211d56acef4c2cb0682c5699d3cc3d5c",
+      "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_linux_amd64.tar.gz",
+      "sha256": "44213ec4915189fd6cd676a3b7076f7710b9a31a69318ac101e8f4af73e12d6c",
       "bin": "kubectl-wild",
       "files": [
         {
