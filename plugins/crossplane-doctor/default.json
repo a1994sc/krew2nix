@@ -1,12 +1,12 @@
 {
   "plugin": "crossplane-doctor",
-  "version": "v0.8.0",
+  "version": "v0.9.0",
   "homepage": "https://github.com/efekaya-devops/crossplane-doctor",
   "description": "Finds Crossplane managed resources that are stuck, for example ones that\ncannot be deleted or that carry an external-create-failed annotation,\nand explains how to unstick them. Also lints compositions.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_darwin_arm64.tar.gz",
-      "sha256": "c6bb2e498ffd5f5bf7b0c3e9553bd7a6abb20c0cb824e8aea190eb689cfaff36",
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.9.0/crossplane-doctor_v0.9.0_darwin_arm64.tar.gz",
+      "sha256": "da6ddfdd16dacf3f09fb220f16768409be0938db2878feb1c77362e5b8dd09f8",
       "bin": "crossplane-doctor",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_linux_arm64.tar.gz",
-      "sha256": "660a69db3f498ff443359a3a567f8ffe132756d8405eb51bbb3dca5af1ee74dd",
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.9.0/crossplane-doctor_v0.9.0_linux_arm64.tar.gz",
+      "sha256": "508a2a2fd3f02dcbc076da36a57cbe5a206cd4c7cc43ceb4469bfeee4afeec06",
       "bin": "crossplane-doctor",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_darwin_amd64.tar.gz",
-      "sha256": "5bc27335d94e9da5653868f1b72946a71cebd15275834aa595dc2f5ead9c894d",
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.9.0/crossplane-doctor_v0.9.0_darwin_amd64.tar.gz",
+      "sha256": "c66edc40257849353dbf99aa27d73fb8daab1ef12983e9bc5994326bd83fa53b",
       "bin": "crossplane-doctor",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_linux_amd64.tar.gz",
-      "sha256": "b500780b01e2dee3270aee1c2d7df52df0beb01e7b7f324f983bfffb1b8616a8",
+      "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.9.0/crossplane-doctor_v0.9.0_linux_amd64.tar.gz",
+      "sha256": "0294fa989cee7fc5d8793eff0a008188fd27ae42a547dabc820b8f806493815e",
       "bin": "crossplane-doctor",
       "files": [
         {
