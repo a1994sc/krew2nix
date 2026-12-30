@@ -1,0 +1,52 @@
+{
+  "plugin": "dangling-doctor",
+  "version": "v0.1.0",
+  "homepage": "https://github.com/mrthankyou/dangling-doctor",
+  "description": "Finds label selectors and name references that resolve to nothing: a\nService selector with a typo, a Pod mounting a missing Secret, a Calico\nBGPPeer selecting nodes by a label the next Kubernetes version removes.\nWorks against a live cluster (read-only) or on manifests in CI, and\nreports as a table, JSON or SARIF.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_darwin_arm64.tar.gz",
+      "sha256": "287933e3fa5d97aba4bd8c9274f5e4a4af95de9eeca7b0ef97c7a6b329249153",
+      "bin": "kubectl-dangling_doctor",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_linux_arm64.tar.gz",
+      "sha256": "c5834f4a888d41527547a16c20809a4b48c26306458b82d74d0dedc12dc14807",
+      "bin": "kubectl-dangling_doctor",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_darwin_amd64.tar.gz",
+      "sha256": "0629efb38b84096256f224073d878e29969474c28341b5050167d6747e724d84",
+      "bin": "kubectl-dangling_doctor",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_linux_amd64.tar.gz",
+      "sha256": "f1416781ea5194a95c200d3ece023cc59b0a510396b826a53a52701250dbf8c8",
+      "bin": "kubectl-dangling_doctor",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "plugin": "cpu-pin",
+  "version": "v0.1.0",
+  "homepage": "https://github.com/kubectl-ltd/kubectl-cpu-pin",
+  "description": "Inspects live Kubelet /proxy/configz and /proxy/metrics/cadvisor endpoints\n(without requiring Prometheus) alongside Pod QoS and HugePages requests to:\n  - Verify active cpuManagerPolicy (static vs none), full-pcpus-only,\n    topologyManagerPolicy (single-numa-node), and reservedSystemCPUs\n  - Flag latency-sensitive Pods falling back to the shared CFS pool due to\n    Burstable QoS or fractional millicore CPU limits\n  - Detect hidden per-container CFS CPU throttling in real time\n  - Identify stranded 1Gi HugePages capacity across bare-metal nodes\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_darwin_arm64.tar.gz",
+      "sha256": "f4a3c66181169c88f5095eb8afa50ea9ec1b0ee409644342cabf7f03d7563d86",
+      "bin": "kubectl-cpu_pin",
+      "files": [
+        {
+          "from": "kubectl-cpu_pin",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_linux_arm64.tar.gz",
+      "sha256": "8376cdaa87dd9df6cfda96760769fc4185c2c9595e6abcba7c27e1a6525b7fc2",
+      "bin": "kubectl-cpu_pin",
+      "files": [
+        {
+          "from": "kubectl-cpu_pin",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_darwin_amd64.tar.gz",
+      "sha256": "adec3a1308c7471652100357d80147a1664e231cae64458f2c8842a61dff560b",
+      "bin": "kubectl-cpu_pin",
+      "files": [
+        {
+          "from": "kubectl-cpu_pin",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_linux_amd64.tar.gz",
+      "sha256": "aaaa8d5322d2d091c631e26bb7322afc9718c2661f2e719a7ce704b254b31a13",
+      "bin": "kubectl-cpu_pin",
+      "files": [
+        {
+          "from": "kubectl-cpu_pin",
+          "to": "."
+        },
+        {
+          "from": "LICENSE",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

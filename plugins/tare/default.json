@@ -1,0 +1,52 @@
+{
+  "plugin": "tare",
+  "version": "v0.2.0",
+  "homepage": "https://github.com/2listic/tare",
+  "description": "Recommends CPU and memory requests from Prometheus history. It reads\nPSI to see whether a container is waiting for CPU, never sizes memory\nbelow a runtime ceiling such as -Xmx or GOMEMLIMIT, never lowers or adds\nCPU limits, and replays its changes through bin packing to report how\nmany nodes they free.\nRead-only: it reads the API and an existing Prometheus through the API\nserver proxy, and installs nothing in the cluster.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_darwin_arm64.tar.gz",
+      "sha256": "c94989bad3a134e1a3ec3a2ea8cdea45e329341e38ed3382ad2d496648beff40",
+      "bin": "kubectl-tare",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_linux_arm64.tar.gz",
+      "sha256": "543e0b2c9c989ed47c18d2fe9ee30718a3aff87860c3db8593b8db86687cec3a",
+      "bin": "kubectl-tare",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_darwin_amd64.tar.gz",
+      "sha256": "b5a9ef14c2ed3cab209f16385e488d6fe803c8b605d49cd9073f3bc7863efd9e",
+      "bin": "kubectl-tare",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_linux_amd64.tar.gz",
+      "sha256": "93aa3653a0ffb208463bde873fe0534da28937279ab087d3a2e75a1a73dcd342",
+      "bin": "kubectl-tare",
+      "files": [
+        {
+          "from": "*",
+          "to": "."
+        }
+      ]
+    }
+  }
+}
