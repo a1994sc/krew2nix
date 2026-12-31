@@ -1,12 +1,12 @@
 {
   "plugin": "syncpod",
-  "version": "v1.0.8",
+  "version": "v1.0.9",
   "homepage": "https://github.com/hashmap-kz/kubectl-syncpod",
   "description": "Small utility that mounts PVCs using a temporary helper pod\nand transfers files via high-performance SFTP, without impacting\napplication containers or requiring in-container tools.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.8/kubectl-syncpod_v1.0.8_darwin_arm64.tar.gz",
-      "sha256": "30dd2a3b9525a26b27579ad92795e183b5dff2a5837c916041fa6fb047aa17cb",
+      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.9/kubectl-syncpod_v1.0.9_darwin_arm64.tar.gz",
+      "sha256": "d2c66057703fd238b870e436c4e5e1b97ac0a615a8c47411466edeeede7ce8f4",
       "bin": "kubectl-syncpod",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.8/kubectl-syncpod_v1.0.8_linux_arm64.tar.gz",
-      "sha256": "d4079a0cd9fc61446f891a60443d8521dc30130e0a552485039fafb2c539e6b4",
+      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.9/kubectl-syncpod_v1.0.9_linux_arm64.tar.gz",
+      "sha256": "0005605c186700794b8d9f7d0199aef2f496f35b734b2e57e11ff2406e700b42",
       "bin": "kubectl-syncpod",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.8/kubectl-syncpod_v1.0.8_darwin_amd64.tar.gz",
-      "sha256": "347a69d3acb48af9d401897a60b2207de298c0203e10a0a597b85164ecfa4740",
+      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.9/kubectl-syncpod_v1.0.9_darwin_amd64.tar.gz",
+      "sha256": "3311ea8c8bc5480e6b6185428869fc0ccdc08d63800be4a152c7c6c1e379ae2c",
       "bin": "kubectl-syncpod",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.8/kubectl-syncpod_v1.0.8_linux_amd64.tar.gz",
-      "sha256": "1d80cf3f8114c65e23de8bebff91eab437d66c28e43d9f6053299862f4899127",
+      "url": "https://github.com/hashmap-kz/kubectl-syncpod/releases/download/v1.0.9/kubectl-syncpod_v1.0.9_linux_amd64.tar.gz",
+      "sha256": "0f40cca3b6b4f5164a2ede7b9c9a3d4677450bda574ff4908416a3e15df3e238",
       "bin": "kubectl-syncpod",
       "files": [
         {

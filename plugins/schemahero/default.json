@@ -1,12 +1,12 @@
 {
   "plugin": "schemahero",
-  "version": "v0.26.3",
+  "version": "v0.26.6",
   "homepage": "https://schemahero.io",
   "description": "SchemaHero is a database schema migration tool that converts a schema\ndefinition into migration scripts to be applied to a database engine\n(with current support for Postgres, Mysql, rqlite and CockroachDB).\n\nSchemaHero allows developers to define a database table schema as a\ndeclarative Kubernetes object and then apply the definition to the\ncluster. The SchemaHero operator will then query the current database\nschema and generate (and optionally apply) the necessary SQL\nstatements to update the database to the desired schema.\n\nTo learn more, try the tutorial at https://schemahero.io/tutorial/\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.3/kubectl-schemahero_darwin_arm64.tar.gz",
-      "sha256": "8e0d7ad468a0923f451d8b65c4b562b7c8f1866d8dc373ad80fcd62c2aa91f94",
+      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.6/kubectl-schemahero_darwin_arm64.tar.gz",
+      "sha256": "5e0f619f258011ba4f00da50f552669fdcce026c8acf81242129ed250ae545d7",
       "bin": "kubectl-schemahero",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.3/kubectl-schemahero_linux_arm64.tar.gz",
-      "sha256": "4d4409ea42a015cbc09c2b5efcbd829dd7c494726219d7f362cb87b8b672b97a",
+      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.6/kubectl-schemahero_linux_arm64.tar.gz",
+      "sha256": "3148e0ccedce6b60f2c2369bc73608c4ec8febb2e618e65fb53d7a6a48f39211",
       "bin": "kubectl-schemahero",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.3/kubectl-schemahero_darwin_amd64.tar.gz",
-      "sha256": "6fcc69501070b0592641b2f3a451b2f86f1b013b3ba9bc4d204bff33d7b7b11b",
+      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.6/kubectl-schemahero_darwin_amd64.tar.gz",
+      "sha256": "a17f4989b7492b51ab938cf0b1e69ba67e84c2408e3c22cfb2f9df8b1f971da7",
       "bin": "kubectl-schemahero",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.3/kubectl-schemahero_linux_amd64.tar.gz",
-      "sha256": "936759bf07eff5c7bea83587db1349d6b9e287869ccd66724d7a5d931610b7f1",
+      "url": "https://github.com/schemahero/schemahero/releases/download/v0.26.6/kubectl-schemahero_linux_amd64.tar.gz",
+      "sha256": "5f63a094387a3bad065bc9b9084b4c23c6d4b50734a7e8c6fbed19b8dc195662",
       "bin": "kubectl-schemahero",
       "files": [
         {
