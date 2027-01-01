@@ -1,0 +1,68 @@
+{
+  "plugin": "throttle",
+  "version": "v0.1.0",
+  "homepage": "https://github.com/shirzady1934/kubectl-throttle",
+  "description": "Times each request of a workload with eBPF and measures how much of its\np99 overlapped CPU-limit (CFS bandwidth) throttling, suggests the\nsmallest limit that meets a target, checks a limit with an A/B in-place\nresize, and writes it into your manifests. Probe Jobs run only for the\nlength of a session.\n",
+  "archSrc": {
+    "aarch64-darwin": {
+      "url": "https://github.com/shirzady1934/kubectl-throttle/releases/download/v0.1.0/kubectl-throttle_v0.1.0_darwin_arm64.tar.gz",
+      "sha256": "231ed4094472923887d633739ed21ef770b0cc358b0bf19f90d50b3785f7fc6a",
+      "bin": "kubectl-throttle",
+      "files": [
+        {
+          "from": "kubectl-throttle_v0.1.0_darwin_arm64/kubectl-throttle",
+          "to": "."
+        },
+        {
+          "from": "kubectl-throttle_v0.1.0_darwin_arm64/LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/shirzady1934/kubectl-throttle/releases/download/v0.1.0/kubectl-throttle_v0.1.0_linux_arm64.tar.gz",
+      "sha256": "9d098568c1a50ed0012e504d075bbbd15576ba11e3588b3e50aa3de9d52230ae",
+      "bin": "kubectl-throttle",
+      "files": [
+        {
+          "from": "kubectl-throttle_v0.1.0_linux_arm64/kubectl-throttle",
+          "to": "."
+        },
+        {
+          "from": "kubectl-throttle_v0.1.0_linux_arm64/LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/shirzady1934/kubectl-throttle/releases/download/v0.1.0/kubectl-throttle_v0.1.0_darwin_amd64.tar.gz",
+      "sha256": "5012186fb98e44819b760a243d7bfde8782ca746be827f0ebe987d1c49c4d27c",
+      "bin": "kubectl-throttle",
+      "files": [
+        {
+          "from": "kubectl-throttle_v0.1.0_darwin_amd64/kubectl-throttle",
+          "to": "."
+        },
+        {
+          "from": "kubectl-throttle_v0.1.0_darwin_amd64/LICENSE",
+          "to": "."
+        }
+      ]
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/shirzady1934/kubectl-throttle/releases/download/v0.1.0/kubectl-throttle_v0.1.0_linux_amd64.tar.gz",
+      "sha256": "40b53b3d534662660d9dba3d1a48bea3dca2c3e1bdeb5f9189597ccc84ae835d",
+      "bin": "kubectl-throttle",
+      "files": [
+        {
+          "from": "kubectl-throttle_v0.1.0_linux_amd64/kubectl-throttle",
+          "to": "."
+        },
+        {
+          "from": "kubectl-throttle_v0.1.0_linux_amd64/LICENSE",
+          "to": "."
+        }
+      ]
+    }
+  }
+}

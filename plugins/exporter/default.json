@@ -1,12 +1,12 @@
 {
   "plugin": "exporter",
-  "version": "v0.10.8",
+  "version": "v0.11.1",
   "homepage": "https://github.com/bakito/kubexporter",
   "description": "KubExporter allows you to export resources from Kubernetes as YAML or JSON files.\nThe configuration allows customization on which resources and which fields to exclude.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/bakito/kubexporter/releases/download/v0.10.8/kubexporter_0.10.8_darwin_arm64.tar.gz",
-      "sha256": "838dcedd9c56b8435246ab86a69e635b567415ac864568d43e664c51cfd0eb62",
+      "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_darwin_arm64.tar.gz",
+      "sha256": "7076cdad42a820a7cfdd1276bf81004b3cd5c209e4fce54225a19a23eb3983a0",
       "bin": "kubexporter",
       "files": [
         {
@@ -16,8 +16,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/bakito/kubexporter/releases/download/v0.10.8/kubexporter_0.10.8_linux_arm64.tar.gz",
-      "sha256": "5edb6da94ada848f94bff0e83d226d99891cf4b8cffc7ed85c2a56e8e819e3ef",
+      "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_linux_arm64.tar.gz",
+      "sha256": "b61e0cfc45f3339ce15912f708ff7eb2f9ea3e46296aed6f834911f2b1c7f5c0",
       "bin": "kubexporter",
       "files": [
         {
@@ -27,8 +27,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/bakito/kubexporter/releases/download/v0.10.8/kubexporter_0.10.8_darwin_amd64.tar.gz",
-      "sha256": "79625d68bbde20cb3448bfcb2bd9b2c22a136dedbc92a0dc2f9328dd867590ae",
+      "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_darwin_amd64.tar.gz",
+      "sha256": "1c37a178a4903e65c4af79b00f2b137ee0dc2a2af93442362f968108de4f7831",
       "bin": "kubexporter",
       "files": [
         {
@@ -38,8 +38,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/bakito/kubexporter/releases/download/v0.10.8/kubexporter_0.10.8_linux_amd64.tar.gz",
-      "sha256": "e2dd07610625d61d06f0ecad1a3d8709142c252304bdd97766999ed03221db51",
+      "url": "https://github.com/bakito/kubexporter/releases/download/v0.11.1/kubexporter_0.11.1_linux_amd64.tar.gz",
+      "sha256": "0ec0ab8963bf3e9dfb0c9b9e98f716da0a884b16a643ab7f5591d07095da211f",
       "bin": "kubexporter",
       "files": [
         {
