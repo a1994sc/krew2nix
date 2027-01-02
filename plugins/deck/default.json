@@ -1,12 +1,12 @@
 {
   "plugin": "deck",
-  "version": "v0.4.0",
+  "version": "v0.5.0",
   "homepage": "https://kubemoot.github.io/kubectl-deck/",
   "description": "kubectl deck is a menu of your cluster's web UIs (Grafana, Swagger UI,\nArgo CD and more) and of local tools such as VS Code. It finds web UIs by\ntheir standard labels and Homepage annotations, opens the one you choose\nthrough a port-forward or a route, copies its login to the clipboard and\nopens your browser. It keeps the forward up when the pod is replaced, uses\nthe cluster, context and credentials kubectl already uses, and binds only to\nthis machine's loopback address.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.4.0/kubectl-deck_v0.4.0_darwin_arm64.tar.gz",
-      "sha256": "c2316ad2537a2ca25fec96e213178868ec423674da71b813814eede32ba6d335",
+      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.5.0/kubectl-deck_v0.5.0_darwin_arm64.tar.gz",
+      "sha256": "8d149c95d7bcce946278e13233a598207d94cbe483eac1455c3ddbd185f2e68c",
       "bin": "kubectl-deck",
       "files": [
         {
@@ -24,8 +24,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.4.0/kubectl-deck_v0.4.0_linux_arm64.tar.gz",
-      "sha256": "b74e1e4320ed30dc3efe27183ffc45dccd3088aedaf2eb6e76fa3f89884aad2b",
+      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.5.0/kubectl-deck_v0.5.0_linux_arm64.tar.gz",
+      "sha256": "2eb3f194f767057b4da1098f52803340fdd872a156350b0da411615d58363934",
       "bin": "kubectl-deck",
       "files": [
         {
@@ -43,8 +43,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.4.0/kubectl-deck_v0.4.0_darwin_amd64.tar.gz",
-      "sha256": "ea4846fce13cccfe9e16e9b0f21d1b69f53828ec0fccf6fcf92ea8ddb0e95f1f",
+      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.5.0/kubectl-deck_v0.5.0_darwin_amd64.tar.gz",
+      "sha256": "e316306db3900c90d0b99205c1f6ea84f19c615800648723c1ae5e0a44cb69f9",
       "bin": "kubectl-deck",
       "files": [
         {
@@ -62,8 +62,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.4.0/kubectl-deck_v0.4.0_linux_amd64.tar.gz",
-      "sha256": "55a0f751b6cdcb6bdb2fa19726240f1b96c8a3416321acbc909d6db0a0246f6d",
+      "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.5.0/kubectl-deck_v0.5.0_linux_amd64.tar.gz",
+      "sha256": "16aa36519ccb6fbe44e8fa18f218119b39c5736f92741137e02279ce1c923654",
       "bin": "kubectl-deck",
       "files": [
         {

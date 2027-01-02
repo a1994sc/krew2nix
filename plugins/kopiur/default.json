@@ -1,12 +1,12 @@
 {
   "plugin": "kopiur",
-  "version": "v0.11.7",
+  "version": "v0.11.8",
   "homepage": "https://kopiur.home-operations.com/cli/",
   "description": "Operates the kopiur Kopia-native Kubernetes backup operator: trigger\nsnapshots and restores, suspend and resume resources, inspect snapshots,\nrun repository maintenance, browse files inside snapshots through a\nread-only in-cluster session, diagnose installs with `doctor`, and\ntranslate VolSync restic configs with `migrate volsync`.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.7/kubectl-kopiur_0.11.7_darwin_arm64.tar.gz",
-      "sha256": "3e876da269025a7a25584167d48eb31ec2a63d3fe9f2175133bc3572563344d4",
+      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.8/kubectl-kopiur_0.11.8_darwin_arm64.tar.gz",
+      "sha256": "75639ad1488011411ca414ba6c4bcfb7797c03cf0548f8afd2104fdac6fe7690",
       "bin": "kopiur",
       "files": [
         {
@@ -20,8 +20,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.7/kubectl-kopiur_0.11.7_linux_arm64.tar.gz",
-      "sha256": "10152185f7beb53bfa9ff307066dce0edfc53c3581b2ffb18ea5f2c69e4b9103",
+      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.8/kubectl-kopiur_0.11.8_linux_arm64.tar.gz",
+      "sha256": "dca3a97ccac72638ac9a4cb516a9ac677f2ce6b13635319cdb6224d1fe591759",
       "bin": "kopiur",
       "files": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.7/kubectl-kopiur_0.11.7_darwin_amd64.tar.gz",
-      "sha256": "e0c5efabf0d2e6b163a51afbefb5c257ad62a38c811e7693326a584a7e0bfb48",
+      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.8/kubectl-kopiur_0.11.8_darwin_amd64.tar.gz",
+      "sha256": "789f06e4a752b86e8515db02af3f01385950d65f69ef59d751a77d31760491ac",
       "bin": "kopiur",
       "files": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.7/kubectl-kopiur_0.11.7_linux_amd64.tar.gz",
-      "sha256": "bf1c468a9ab3c799e500ad06b26d0340ab143e16474bfd3c2d5436e3cc664b0e",
+      "url": "https://github.com/home-operations/kopiur/releases/download/0.11.8/kubectl-kopiur_0.11.8_linux_amd64.tar.gz",
+      "sha256": "e480ea4d0dd4bec5255f3c6851b78f5140a2f76a0cdce5ed1a682c676f1e5b13",
       "bin": "kopiur",
       "files": [
         {

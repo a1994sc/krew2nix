@@ -1,12 +1,12 @@
 {
   "plugin": "cfgd",
-  "version": "v0.13.1",
+  "version": "v0.14.0",
   "homepage": "https://github.com/tj-smith47/cfgd",
   "description": "kubectl-cfgd attaches cfgd modules — portable bundles of CLI\ntools, dotfiles, shell config, and packages — to running\nKubernetes workloads without rebuilding the upstream image.\nIt can patch a workload's pod template to roll modules out,\nstart an ephemeral debug container with modules mounted, exec\ninto a pod with modules available, and report fleet-wide\nmodule status.\n\nModules are mounted by the cfgd CSI driver and admission webhook.\nTo declare and reconcile local machine state, install the cfgd CLI.\n",
   "archSrc": {
     "aarch64-darwin": {
-      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-darwin-arm64.tar.gz",
-      "sha256": "ddfb5bf34e17eb03f7c38858cac26496a5c5b298116738e64e1c274f2d85b02b",
+      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.14.0/cfgd-0.14.0-darwin-arm64.tar.gz",
+      "sha256": "3bc814738e1a864e4fdb17d7e44d0c8315ffdb246049e71798a3359171c28b3a",
       "bin": "cfgd",
       "files": [
         {
@@ -24,8 +24,8 @@
       ]
     },
     "aarch64-linux": {
-      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-linux-arm64.tar.gz",
-      "sha256": "d9025a178783660b809b327302f8a02af25ae638e92b3ac87cced41f8a1cb378",
+      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.14.0/cfgd-0.14.0-linux-arm64.tar.gz",
+      "sha256": "92cc0456a531c2757f0e02e0aa258c1f13236471b5e519b281a5d3cd908aa701",
       "bin": "cfgd",
       "files": [
         {
@@ -43,8 +43,8 @@
       ]
     },
     "x86_64-darwin": {
-      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-darwin-amd64.tar.gz",
-      "sha256": "1929640e0ba2bca785227a872afe5aee98cf2918a4aea1b3bb1c42d4eae5f850",
+      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.14.0/cfgd-0.14.0-darwin-amd64.tar.gz",
+      "sha256": "6d0eae26ea387586f9b5d6ca93851364448540e4666947cb4e65f190f39bbf91",
       "bin": "cfgd",
       "files": [
         {
@@ -62,8 +62,8 @@
       ]
     },
     "x86_64-linux": {
-      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-linux-amd64.tar.gz",
-      "sha256": "fc6cacce43a37e0a5d231d3971e8bbfba5392fba12c35fac2ae5110d3d55c116",
+      "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.14.0/cfgd-0.14.0-linux-amd64.tar.gz",
+      "sha256": "086d3293d1ede97df907f4cc6b38b2feb69fda2a36c5293bd1b105555ce1711b",
       "bin": "cfgd",
       "files": [
         {
